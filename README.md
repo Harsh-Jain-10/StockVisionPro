@@ -18,7 +18,6 @@
   [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
   <br />
-
   <h3>Institutional Quantitative Intelligence, Machine Learning Forecasts & Algorithmic Strategy Laboratory</h3>
 
   <p align="center">
